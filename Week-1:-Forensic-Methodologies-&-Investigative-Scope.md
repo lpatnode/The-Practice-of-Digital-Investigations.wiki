@@ -33,4 +33,4 @@ This week we examined methodologies for performing a digital forensic investigat
 * Aim to touch as little original data as possible. If using original data, there is greater chance that you could somehow alter the data making it essentially unusable for your forensic investigation. Instead, you should always work from copies of data.
 * First step in any investigation: Always take two completed copies (a.k.a. bit-level copies) of the data; one to work from, and one that you can restore from if needed.
 >* You can do this with many of the industry standard tools such as Encase, FTK Imager, or basic Linux tools like DCFLDD
-* <Federal rules of evidence>(https://www.law.cornell.edu/rules/fre) provides guidelines for the authentication and identification of evidence for admissibility under rules 901 and 902.
+* [Federal rules of evidence](https://www.law.cornell.edu/rules/fre) provides guidelines for the authentication and identification of evidence for admissibility under rules 901 and 902.
