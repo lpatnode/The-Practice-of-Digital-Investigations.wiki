@@ -64,3 +64,4 @@ The order of volatility is a forensic principle for collecting data from a syste
 
 * It is important that we shouldn't exceed our knowledge. Don't take on an investigation that exceeds your skills or specializations in digital forensics. This is an issue in other fields too, such as IT. 
 >>* Referring to a specialist is okay. Think of the healthcare industry.
+>>* In the field of forensics, if you overextend your knowledge, it affects your reputation which is one of the most important things as a forensic examiner. You don't want your lack of knowledge to come out in court, for example.
