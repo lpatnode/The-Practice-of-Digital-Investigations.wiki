@@ -60,4 +60,4 @@ The order of volatility is a forensic principle for collecting data from a syste
 >> 8. Secondary memory
 >> 9. Router configuration
 >> 10. Network topology
->>>>>>>>>>>>>[[https://o.quizlet.com/2xhX4w9sbuERDeL1ySleNw_b.png|alt=Volatility by Data Type]]
+>>>>>>[[https://o.quizlet.com/2xhX4w9sbuERDeL1ySleNw_b.png|alt=Volatility by Data Type]]
