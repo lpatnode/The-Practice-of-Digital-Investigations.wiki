@@ -1,0 +1,2 @@
+# About
+This is the GitHub wiki page for the course DFS-501-85: The Practice of Digital Investigations. Here you will find notes from the lecture videos, notes from the labs, completed deliverables, and a final project.
