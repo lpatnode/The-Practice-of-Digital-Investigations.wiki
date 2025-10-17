@@ -22,10 +22,10 @@ This week we examined methodologies for performing a digital forensic investigat
 **Opposing Council**
 **Rules of Evidence**
 **Chain of Custody**
-**Daubert Standard**
+###Daubert Standard
 The Daubert standard is the legal framework used by judges in U.S. federal courts to assess the reliability and relevance of scientific, technical, or specialized expert witness testimony, including forensic evidence. The standard emerged from the 1993 Supreme Court case Daubert v. Merrell Dow Pharmaceuticals, which established the judge as a "gatekeeper" responsible for determining the admissibility of such evidence. 
 
-**Order of Volatility**
+### Order of Volatility
 The order of volatility is a forensic principle for collecting data from a system, starting with the most volatile information and moving to the least volatile, to ensure critical evidence isn't lost. 
 
 # Tools
