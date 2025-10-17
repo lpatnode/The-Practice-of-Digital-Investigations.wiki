@@ -46,6 +46,7 @@ The order of volatility is a forensic principle for collecting data from a syste
 >>* You can do this with many of the industry standard tools such as Encase, FTK Imager, or basic Linux tools like DCFLDD
 
 * [Federal rules of evidence](https://www.law.cornell.edu/rules/fre) provides guidelines for the authentication and identification of evidence for admissibility under rules 901 and 902.
+>>*  The rules of evidence should always guide your methodology.
 
 * A forensic examiner may be called upon to testify that an item is what it is claimed to be. In order to be able to authenticate data and process, it's important that we understand the why behind the what with automatic tools like FTK Imager.
 
@@ -65,3 +66,12 @@ The order of volatility is a forensic principle for collecting data from a syste
 * It is important that we shouldn't exceed our knowledge. Don't take on an investigation that exceeds your skills or specializations in digital forensics. This is an issue in other fields too, such as IT. 
 >>* Referring to a specialist is okay. Think of the healthcare industry.
 >>* In the field of forensics, if you overextend your knowledge, it affects your reputation which is one of the most important things as a forensic examiner. You don't want your lack of knowledge to come out in court, for example.
+
+* Create an analysis plan is also very important. Before you begin ANY forensic investigation, you should have a defined plan for analysis. For example, how will you gather the evidence, is there concern about evidence tampering, what tools will you use? etc. 
+
+* Three main technical data considerations: lifespan of information, collecting information quickly, and collecting bit-level information. 
+>>* How long is the information valid? Refer to the order of volatility- data types have different life spans. For example, network information may only exist for the time in which the data is passing through a router. That may only be milliseconds.
+>>* Collection should be as quickly as possible to avoid issues with volatility. Sometimes data retention is based on a companies policies or requirements set by the company of the state or even federal government.
+>>* Data collection should be at the bit-level (think 1's and 0's). As investigators, we have to see if bit-level data has been hidden. We need to use tools that allow evaluation and manipulation of bit-level data. This might look like reconstructing fragments of a file in order to find a deleted file. We don't want to depend on the operating systems representation of the data, we should depend on the bit-level data.
+
+* [DC3 standards](https://www.dc3.mil/Missions/Cyber-Forensics-Laboratory/)
