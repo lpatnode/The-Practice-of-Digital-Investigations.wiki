@@ -71,6 +71,8 @@ The order of volatility is a forensic principle for collecting data from a syste
 >>* Collection should be as quickly as possible to avoid issues with volatility. Sometimes data retention is based on a companies policies or requirements set by the company of the state or even federal government.
 >>* Data collection should be at the bit-level (think 1's and 0's). As investigators, we have to see if bit-level data has been hidden. We need to use tools that allow evaluation and manipulation of bit-level data. This might look like reconstructing fragments of a file in order to find a deleted file. We don't want to depend on the operating systems representation of the data, we should depend on the bit-level data.
 
+* If two tools are able to yield the same results, it's a powerful indication that the evidence is accurate. It would be difficult for the opposing council to find issue with your examination.
+
 # Additional Resources
 
 * [Federal rules of evidence](https://www.law.cornell.edu/rules/fre)
@@ -78,4 +80,3 @@ The order of volatility is a forensic principle for collecting data from a syste
 * [DC3 standards](https://www.dc3.mil/Missions/Cyber-Forensics-Laboratory/)
 
 * [The DFRWS Framework](https://dfrws.org/wp-content/uploads/2019/06/2004_USA_pres-a_framework_for_digital_forensic_science.pdf)
-* 
