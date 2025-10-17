@@ -23,7 +23,8 @@ This week we examined methodologies for performing a digital forensic investigat
 * Rules of Evidence
 * Chain of Custody
 * Dolbert Standard
-* Order of Volatility
+**Order of Volatility**
+The order of volatility is a forensic principle for collecting data from a system, starting with the most volatile information and moving to the least volatile, to ensure critical evidence isn't lost. 
 
 # Tools
 * FTK Imager
