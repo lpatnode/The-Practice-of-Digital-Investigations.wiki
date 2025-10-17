@@ -8,21 +8,27 @@ This week we examined methodologies for performing a digital forensic investigat
 4. [Common Frameworks](https://www.youtube.com/watch?v=vIjZywNNZ-8&list=PLOyoN66N_b2XRE63Y20XM5NpC9coc9NEQ&index=4)
 
 # Terminology
-* Forensic Methodology
-* Framework
-* Network Forensic Investigation
-* Traditional Forensics
-* Incident Response
-* Digital Forensics/Incident Response (DFIR)
-* Original Data
-* Complete Copies
-* Bit-Level Copies
-* Low Cards Principle
-**Digital Evidence**
-**Opposing Council**
-**Rules of Evidence**
-**Chain of Custody**
-###Daubert Standard
+
+### Original Data
+The source of the forensic image. The goal is to touch the original data as little as possible.
+
+### Forensic Image
+A forensics image is an image containing the bit-level data. This is an exact, sector-by-sector copy of a digital storage device to preserve all data, including active, deleted, and unallocated files, for later analysis
+
+
+### Locard's Exchange Principle
+Locard's exchange principle is a foundational concept in forensic science that states that whenever two objects come into contact, there is a mutual exchange of material. This principle can be summarized as, "Every contact leaves a trace".
+
+### Digital Evidence
+Information stored or transmitted in binary form that can be used in a court of law
+
+### Rules of Evidence
+Legal principles that govern what information can be presented in court, including forensic evidence like DNA or ballistics. These rules determine if evidence is admissible, ensuring it is relevant, reliable, and trustworthy to help a fact-finder decide a case, not based on bias or misinformation.
+
+### Chain of Custody
+The chronological documentation that records the sequence of who handled evidence from the moment it was collected to its presentation in court. This unbroken trail is crucial for proving the evidence's integrity and ensuring it has not been tampered with, substituted, or contaminated.
+
+### Daubert Standard
 The Daubert standard is the legal framework used by judges in U.S. federal courts to assess the reliability and relevance of scientific, technical, or specialized expert witness testimony, including forensic evidence. The standard emerged from the 1993 Supreme Court case Daubert v. Merrell Dow Pharmaceuticals, which established the judge as a "gatekeeper" responsible for determining the admissibility of such evidence. 
 
 ### Order of Volatility
