@@ -61,3 +61,6 @@ The order of volatility is a forensic principle for collecting data from a syste
 >> 9. Router configuration
 >> 10. Network topology
 >>>>>>[[https://o.quizlet.com/2xhX4w9sbuERDeL1ySleNw_b.png|alt=Volatility by Data Type]]
+
+* It is important that we shouldn't exceed our knowledge. Don't take on an investigation that exceeds your skills or specializations in digital forensics. This is an issue in other fields too, such as IT. 
+>>* Referring to a specialist is okay. Think of the healthcare industry.
