@@ -33,17 +33,17 @@ This week we examined methodologies for performing a digital forensic investigat
 # Concepts
 * Aim to touch as little original data as possible. If using original data, there is greater chance that you could somehow alter the data making it essentially unusable for your forensic investigation. Instead, you should always work from copies of data.
 * First step in any investigation: Always take two completed copies (a.k.a. bit-level copies) of the data; one to work from, and one that you can restore from if needed.
->>>* You can do this with many of the industry standard tools such as Encase, FTK Imager, or basic Linux tools like DCFLDD
+>>* You can do this with many of the industry standard tools such as Encase, FTK Imager, or basic Linux tools like DCFLDD
 * [Federal rules of evidence](https://www.law.cornell.edu/rules/fre) provides guidelines for the authentication and identification of evidence for admissibility under rules 901 and 902.
 * A forensic examiner may be called upon to testify that an item is what it is claimed to be. In order to be able to authenticate data and process, it's important that we understand the why behind the what with automatic tools like FTK Imager.
 * General order of volatility is:
-> 1. Registers and cache
-> 2. Routing tables
-> 3. ARP cache
-> 4. Process table
-> 5. Kernel statistics and modules
-> 6. Main memory
-> 7. Temporary file systems
-> 8. Secondary memory
-> 9. Router configuration
-> 10. Network topology
+>> 1. Registers and cache
+>> 2. Routing tables
+>> 3. ARP cache
+>> 4. Process table
+>> 5. Kernel statistics and modules
+>> 6. Main memory
+>> 7. Temporary file systems
+>> 8. Secondary memory
+>> 9. Router configuration
+>> 10. Network topology
