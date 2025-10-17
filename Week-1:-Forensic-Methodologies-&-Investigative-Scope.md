@@ -38,6 +38,7 @@ The order of volatility is a forensic principle for collecting data from a syste
 * FTK Imager
 * Encase
 * DCFLDD
+* Autopsy
 
 # Concepts
 * Aim to touch as little original data as possible. If using original data, there is greater chance that you could somehow alter the data making it essentially unusable for your forensic investigation. Instead, you should always work from copies of data.
@@ -73,6 +74,8 @@ The order of volatility is a forensic principle for collecting data from a syste
 
 * If two tools are able to yield the same results, it's a powerful indication that the evidence is accurate. It would be difficult for the opposing council to find issue with your examination.
 
+* We have to document our forensic methodology and findings. This helps to professionally present your findings. Need to be able to replicate the method and be able to follow it for multiple types of investigations. Without the documentation, courts are unlikely to accept results.
+
 # Additional Resources
 
 * [Federal rules of evidence](https://www.law.cornell.edu/rules/fre)
@@ -80,3 +83,5 @@ The order of volatility is a forensic principle for collecting data from a syste
 * [DC3 standards](https://www.dc3.mil/Missions/Cyber-Forensics-Laboratory/)
 
 * [The DFRWS Framework](https://dfrws.org/wp-content/uploads/2019/06/2004_USA_pres-a_framework_for_digital_forensic_science.pdf)
+
+* [An Event-Based Digital Forensics Investigation Framework](https://www.cerias.purdue.edu/assets/pdf/bibtex_archive/2004-53.pdf)
