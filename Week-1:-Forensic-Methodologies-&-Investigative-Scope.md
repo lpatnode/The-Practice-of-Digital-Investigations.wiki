@@ -1,6 +1,12 @@
 # Overview
 This week we examined methodologies for performing a digital forensic investigations. In different sectors of the industry, there are very specific techniques for digital forensics; however, it is important to also understand the general framework for approaching an effective forensic investigation. A forensic methodology is not a step-by-step set of instructions but, rather, a high-level plan for how you would expect a forensic investigation should happen. And, while technical tasks are usually included in any good methodological approach, a good process model often also includes steps detailing planning and preparation, wrap-up and reporting, and any policies or other requirements you feel are necessary to successfully handle an investigation. By the end of this course, you will draft a digital forensic methodology based on a corporate espionage investigation that will be provided to you.
 
+# Lecture Videos
+1. [Methodologies](https://www.youtube.com/watch?v=8GVybARqFIM&list=PLOyoN66N_b2XRE63Y20XM5NpC9coc9NEQ&index=1)
+2. [Rules of Evidence](https://www.youtube.com/watch?v=zL5HW8IkwNs&list=PLOyoN66N_b2XRE63Y20XM5NpC9coc9NEQ&index=2) 
+3. [Technical Information](https://www.youtube.com/watch?v=rvM51wDKGak&list=PLOyoN66N_b2XRE63Y20XM5NpC9coc9NEQ&index=3)
+4. [Common Frameworks](https://www.youtube.com/watch?v=vIjZywNNZ-8&list=PLOyoN66N_b2XRE63Y20XM5NpC9coc9NEQ&index=4)
+
 # Terminology
 * Forensic Methodology
 * Framework
@@ -8,3 +14,8 @@ This week we examined methodologies for performing a digital forensic investigat
 * Traditional Forensics
 * Incident Response
 * Digital Forensics/Incident Response (DFIR)
+* Original Data
+
+# Concepts
+* Aim to touch as little original data as possible. If using original data, there is greater chance that you could somehow alter the data making it essentially unusable for your forensic investigation. Instead work from copies of the data.
+* Always take two copies of the data; one to work from, and one that you can restore from if needed.
