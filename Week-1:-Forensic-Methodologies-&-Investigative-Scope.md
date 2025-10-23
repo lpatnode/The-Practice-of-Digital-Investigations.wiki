@@ -9,6 +9,9 @@ This week we examined methodologies for performing a digital forensic investigat
 
 # Terminology
 
+### Digital Forensics
+The retrieval, analysis, and use of digital evidence in a civil or criminal investigation.
+
 ### Original Data
 The source of the forensic image. The goal is to touch the original data as little as possible.
 
@@ -85,3 +88,6 @@ The order of volatility is a forensic principle for collecting data from a syste
 * [The DFRWS Framework](https://dfrws.org/wp-content/uploads/2019/06/2004_USA_pres-a_framework_for_digital_forensic_science.pdf)
 
 * [An Event-Based Digital Forensics Investigation Framework](https://www.cerias.purdue.edu/assets/pdf/bibtex_archive/2004-53.pdf)
+
+# Sources
+* Hayes, D. R. (n.d.). A Practical Guide to Digital Forensics Investigations, 2nd Edition. Retrieved from https://platform.virdocs.com/read/1662464/14/#/4/2/2[ch01],/3:0,/3:0
