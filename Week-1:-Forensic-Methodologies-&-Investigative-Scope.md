@@ -37,11 +37,21 @@ The Daubert standard is the legal framework used by judges in U.S. federal court
 ### Order of Volatility
 The order of volatility is a forensic principle for collecting data from a system, starting with the most volatile information and moving to the least volatile, to ensure critical evidence isn't lost. 
 
+### Inculpatory Evidence
+Evidence to establish guilt or blame.
+
+### Exculpatory Evidence
+Evidence to establish innocence.
+
+### Evidence Tampering
+Concealment, destruction, alteration, or falsification of evidence. Crime in many states. See the Mattel v. MGA Entertainment, Inc. case.
+
 # Tools
 * FTK Imager
 * Encase
 * DCFLDD
 * Autopsy
+* X-Ways
 
 # Concepts
 * Aim to touch as little original data as possible. If using original data, there is greater chance that you could somehow alter the data making it essentially unusable for your forensic investigation. Instead, you should always work from copies of data.
@@ -78,6 +88,43 @@ The order of volatility is a forensic principle for collecting data from a syste
 * If two tools are able to yield the same results, it's a powerful indication that the evidence is accurate. It would be difficult for the opposing council to find issue with your examination.
 
 * We have to document our forensic methodology and findings. This helps to professionally present your findings. Need to be able to replicate the method and be able to follow it for multiple types of investigations. Without the documentation, courts are unlikely to accept results.
+
+* The word "forensics" means suitable for a court of law. Evidence used in an investigation needs to be retrieved, handled, and analyzed in a forensically sound manner. Hayes, D. R. (n.d.)
+
+* Forensically sound means that there cannot be any chance of tampering. The evidence needs to remain in its original state and the chain of custody must be documented.
+
+* Myth: Computer Security and Computer Forensics are the same.
+>>>* Computer security is proactive (before an incident or crime)
+>>>* Digital forensics is reactive (after an incident or a crime has occurred)
+
+* Myth: Computer Forensics is about Investigating Computer Crime
+>>>* Computer forensics is not only about solving computer crime. It is equally important in other cases, such as murder, embezzlement, and corporate espionage. 
+>>>* [Example](https://www.ojp.gov/ncjrs/virtual-library/abstracts/mass-shootings-virginia-tech-april-16-2007-report-review-panel)
+
+* E-mail is very important for digital investigations. It can provides evidence of control, ownership, and intent.
+>>>* E-mail is often used to prove guilt through controls ownership and intent in child pornography or murder cases.
+>>>* MD5 hashing can be used to verify that an image from one computer is the same as an image file found on another computer.
+>>>* E-mail can also be used to help reconstruct the chain of events that let up to a crime because of the dates and times on email chains.
+>>>* E-mail can also provide the endurance of evidence. Because email is stored in the recipients email, on the email servers during transit, and the source email, simple deletion of data doesn't always get rid of the evidence.
+>>>* E-mail also provides admissibility as judges often accept this as a form of evidence. See Rombom et al. v. Weberman et al.
+>>>* Stored Communications Act (SCA) protects emails. Disagreement between big companies like the government and email provides like Google and Yahoo.
+
+* Images are important to digital investigations. They contain metadata that can often help with a case. Metadata can include camera type, GPS location, etc.
+>>>* Most common forms of photos are .bmp, .jpg, .tiff, and .png.
+>>>* Online platforms often strip metadata before uploading. This means getting the data may require a subpoena. 
+
+* Debate between you should pull the plug on a computer you are forensically investigating is still ongoing. Most people believe you should not because websites visited and internet search history is temporarily stored in RAM. 
+
+* Mobile forensics has become increasingly important. Cell phones are used to track down suspects. You can see who they know (contacts), appointments (calendar), who they have been speaking to (call logs), and what the person has been saying (text messages, email, social media, etc.)
+
+* Skills needed for forensic investigation:
+>>>* Computer science
+>>>* Legal expertise
+>>>* Communication
+>>>* Linguistic abilities
+>>>* Continuous learning
+>>>* Programming
+>>>* An appreciation for confidentiality
 
 # Additional Resources
 
